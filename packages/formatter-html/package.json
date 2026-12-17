@@ -79,7 +79,7 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "tailwindcss": "^4.3.1",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-singlefile": "^2.3.0"
   }
 }
